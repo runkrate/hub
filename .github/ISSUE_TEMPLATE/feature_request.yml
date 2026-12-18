@@ -17,7 +17,7 @@ body:
         - console (zen CLI / core engine)
         - web (HarmonyUI dashboard)
         - setup (first-boot wizard)
-        - apps-official-source (official applications)
+        - krate-apps/sources (Core applications)
         - apps-community (community applications)
         - apps-extensions (plugins & themes)
         - docs (documentation)

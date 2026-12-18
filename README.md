@@ -45,8 +45,8 @@ Issues are triaged here and tracked on the org [GitHub Project](https://github.c
 | CLI & core engine | [console](https://github.com/runkrate/console) |
 | Web dashboard | [web](https://github.com/runkrate/web) |
 | First-boot setup | [setup](https://github.com/runkrate/setup) |
-| Official apps (authoring) | [krate-apps/sources](https://github.com/krate-apps/sources) |
-| Official apps (mirror) | [krate-apps/core](https://github.com/krate-apps/core) |
+| Core apps (authoring) | [krate-apps/sources](https://github.com/krate-apps/sources) |
+| Apps mirror (Core + community) | [krate-apps/bundle](https://github.com/krate-apps/bundle) |
 | Community apps | [krate-apps/community](https://github.com/krate-apps/community) |
 | Extensions & themes | [krate-apps/extensions](https://github.com/krate-apps/extensions) |
 | Documentation | [docs](https://github.com/runkrate/docs) |
